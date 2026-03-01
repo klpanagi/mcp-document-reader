@@ -1,0 +1,63 @@
+{
+  "name": "@klpanagi/mcp-document-reader",
+  "version": "0.1.0",
+  "description": "MCP server for extracting text content from office documents (DOCX, XLSX, PPTX, PDF, ODT, ODS, ODP, RTF)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "bin": {
+    "mcp-document-reader": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "document-reader",
+    "docx",
+    "xlsx",
+    "pptx",
+    "pdf",
+    "odt",
+    "rtf",
+    "office",
+    "text-extraction",
+    "ai-agents",
+    "claude",
+    "opencode"
+  ],
+  "author": "klpanagi",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/klpanagi/mcp-document-reader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/klpanagi/mcp-document-reader/issues"
+  },
+  "homepage": "https://github.com/klpanagi/mcp-document-reader#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "officeparser": "^6.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0",
+    "bun-types": "^1.2.0"
+  }
+}
